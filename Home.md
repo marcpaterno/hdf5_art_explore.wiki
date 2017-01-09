@@ -1,0 +1,1 @@
+The software contained in this repository is a research prototype for a library that stores neutrino detector data in HDF5. It is a collaboration between Fermi National Accelerator Laboratory (FNAL) and The HDF Group (THG).
